@@ -1,8 +1,8 @@
 
 :root { --acento: #1f6f43; --texto: #1d2329; --texto-2: #5b6570; --borde: #d9dee3; --suave: #f3f5f7; --mal: #b3261e; }
 * { box-sizing: border-box; } body { margin: 0; font: 15px/1.5 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: var(--texto); background: #fff; }
-a { color: var(--acento); } .cab { display: flex; gap: 12px; align-items: center; padding: 10px 20px; border-bottom: 1px solid var(--borde); }
-.marca { font-weight: 700; text-decoration: none; font-size: 1.05rem; } .sp { flex: 1; } .tenue { color: var(--texto-2); font-size: .85rem; }
+a { color: var(--acento); } .cab { display: flex; gap: 12px; align-items: center; padding: 10px 20px; border-bottom: 1px solid var(--borde); flex-wrap: wrap; }
+.marca { font-weight: 700; text-decoration: none; font-size: 1.05rem; } .sp { flex: 1; } .tenue { color: var(--texto-2); font-size: .85rem; } .langs { font-size: .8rem; }
 main { max-width: 980px; margin: 0 auto; padding: 16px 20px 40px; } h1 { font-family: ui-monospace, Menlo, monospace; margin: 6px 0 4px; font-size: 1.6rem; }
 h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: var(--texto-2); margin: 26px 0 8px; } .n { background: var(--suave); border-radius: 8px; padding: 0 7px; font-weight: 500; font-size: .8rem; }
 .meta { color: var(--texto-2); margin: 0 0 12px; } .migas { font-size: .82rem; color: var(--texto-2); }
