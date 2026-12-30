@@ -6,7 +6,7 @@ const SHELL = 'pc-shell-v1', DATA = 'pc-data-v1', PAGES = 'pc-pages-v1'
 const KEEP = [SHELL, DATA, PAGES]
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(SHELL).then((c) => c.addAll(['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png',
+  e.waitUntil(caches.open(SHELL).then((c) => c.addAll(['./', 'es/', 'de/', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png',
     'data/index.json', 'data/specs.json', 'data/specs-modelos.json'])).then(() => self.skipWaiting()))
 })
 
